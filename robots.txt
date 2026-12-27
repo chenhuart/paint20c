@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paint20c.chenhua.net/sitemap.xml
