@@ -2,7 +2,7 @@
  "century": "paint20c",
  "collection": "paintings",
  "base_url": "https://paint20c.chenhua.net",
- "count": 521,
+ "count": 522,
  "images": [
   {
    "id": "auto-9fd3fc18",
@@ -11077,6 +11077,31 @@
    "region": "跨地域",
    "topic": "风景",
    "curation_theme": "山水与自然",
+   "primary": true
+  },
+  {
+   "id": "curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b",
+   "title": "安姆丽塔·谢尔-吉尔自画像",
+   "title_en": "Self-Portrait by Amrita Sher-Gil",
+   "year": 1931,
+   "date_label": "1931年",
+   "collection": "paintings",
+   "content_type": "painting",
+   "decade": "1930s",
+   "path": "paintings/1930s/curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b-7e380e9f.jpg",
+   "url": "https://paint20c.chenhua.net/paintings/1930s/curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b-7e380e9f.jpg",
+   "preview_url": "/next/images/20century/paintings/1930s/curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b-7e380e9f.jpg",
+   "thumb_url": "https://paint20c.chenhua.net/thumbs/paintings/1930s/curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b-7e380e9f.jpg",
+   "thumb_preview_url": "/next/images/20century/thumbs/paintings/1930s/curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b-7e380e9f.jpg",
+   "detail_collection": "paintings",
+   "detail_slug": "curated-sas-1931-amrita-sher-gil-self-portrait-wi-e6356b",
+   "sha256": "7e380e9fd17b81748a45c3a6bc44d296f65ddf816ac7f7830784751af4198a0c",
+   "bytes": 186315,
+   "width": 861,
+   "height": 1061,
+   "region": "南亚",
+   "topic": "面孔",
+   "curation_theme": "人物与自我",
    "primary": true
   },
   {
